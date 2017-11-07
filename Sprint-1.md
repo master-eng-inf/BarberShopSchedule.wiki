@@ -1,4 +1,4 @@
-## Sprint planning
+![](https://drive.google.com/file/d/1byZo567cJk6q7R4Z5xbYq3alQc84T9X4/view?usp=sharing)## Sprint planning
 
 ## Sprint daily meeting
 ### Tuesday, 24 October

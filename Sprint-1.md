@@ -2,13 +2,13 @@
 ### Tuesday, 24 October
 - We talk about the requirements of the application and possible new features.
 ### Wednesday, 25 October
-- We discussed about the application data model.
+- Discuss about the application data model.
 ### Monday, 30 October
-- We redesign the application data model.
+- Redesign the application data model.
 ### Tuesday, 31 October
-- We start the application interface.
+- Brain storm about the application interface.
 ### Monday, 6 November
-- We have worked on the application interface.
+- Minor changes on the application interface.
 ## Sprint review
 - We have talked about some application features. We get some new ideas for the review system. We also have talked about the home page promotions. Finally, we discuss about closing tasks in order to get a better approximation of the burndown chart.
 ## Sprint restrospective

@@ -1,5 +1,5 @@
 ## Login Page
-![](https://imgur.com/o7dS5ZN)
+![](https://i.imgur.com/o7dS5ZN.png)
 
 # User interface
 

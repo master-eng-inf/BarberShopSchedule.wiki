@@ -4,36 +4,36 @@
 # User interface
 
 ## Home
-![](https://imgur.com/IDkGVNx)
+![](https://i.imgur.com/UK8BoE8.png)
 
 ## Barber shops list
-![](https://imgur.com/06kn03U)
+![](https://i.imgur.com/7JUF7Wy.png)
 
 ## Barber shop general information
-![](https://imgur.com/2CoehXT)
+![](https://i.imgur.com/4QGiSCR.png)
 
 ## Barber shop schedule information
-![](https://imgur.com/ru6VVZ4)
+![](https://i.imgur.com/j1SFJD5.png)
 
 ## Barber shop prices/promotions
-![](https://imgur.com/EUgYF9f)
+![](https://i.imgur.com/bD6kxys.png)
 
 ## Barber shop free hours page
-![](https://imgur.com/NZ0uwlZ)
+![](https://i.imgur.com/DeT2TC0.png)
 
 ## Barber shop prices (pre appointment)
-![](https://imgur.com/dPT6mvQ))
+![](https://i.imgur.com/HGSZB9t.png)
 
 # Barber interface
 
 ## Home
-![](https://imgur.com/0TUGOe4)
+![](https://i.imgur.com/ooHwetj.png)
 
 ## Schedule
-![](https://imgur.com/HoXbXfq)
+![](https://i.imgur.com/TF7GJHs.png)
 
 ## Services
-![](https://imgur.com/nwddMNo)
+![](https://i.imgur.com/1nZajhn.png)
 
 ## Promotions
-![](https://imgur.com/3bxWeVu)
+![](https://i.imgur.com/OuSu6jm.png)

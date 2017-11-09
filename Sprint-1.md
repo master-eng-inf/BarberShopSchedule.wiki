@@ -12,4 +12,4 @@
 ## Sprint review
 - We have talked about some application features. We get some new ideas for the review system. We also have talked about the home page promotions. Finally, we discuss about closing tasks in order to get a better approximation of the burndown chart.
 ## Sprint restrospective
-![](https://lh6.googleusercontent.com/0h9wWVDQo9FBXXMZdl65bz2qxr8_2qvOE2Xmrh7GbwonUNSbCXkQp4vbNHiZbdHXUn33CPZWHntPrnhp23dX=w1366-h637-rw)
+![](https://lh6.googleusercontent.com/3Cw0wNGN_FfxVphXFHpTt5RA0m8FxzwqH5fDTu39w-H0pmf-QPckOM-w52t50U4Z4pZ0d40YZuq9so5Lv5OO=w1366-h637-rw)

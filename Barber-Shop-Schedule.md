@@ -16,6 +16,6 @@ The purpose of this wiki is to gather all the information and documentation abou
 ## Development Documentation
 
 ### [Sprint 1](https://github.com/master-eng-inf/BarberShopSchedule/wiki/Sprint-1)
-
+### [Sprint 2](https://github.com/master-eng-inf/BarberShopSchedule/wiki/Sprint-II)
 
 ## Final Documentation

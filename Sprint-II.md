@@ -1,7 +1,7 @@
 ## Table of contents
 * [Daily meetings](#daily-meetings)
-* Sprint planning
-* Sprint backlog and estimation
+* [Sprint planning](#sprint-planning)
+* [Sprint backlog and estimation](#sprint-backlog-and-estimation)
 
 ## Daily meetings
 

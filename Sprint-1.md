@@ -1,5 +1,5 @@
 ## Table of contents
-* [Sprint daily meeting](#sprint-daily-meetings)
+* [Sprint daily meeting](#sprint-daily-meeting)
 * [Sprint review](#sprint-review)
 * [Sprint retrospective](#sprint-retrospective)
 * [Sprint backlog tasks and estimation](#sprint-backlog-tasks-and-estimation)

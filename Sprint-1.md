@@ -13,3 +13,19 @@
 - We have talked about some application features. We get some new ideas for the review system. We also have talked about the home page promotions. Finally, we discuss about closing tasks in order to get a better approximation of the burndown chart.
 ## Sprint restrospective
 ![](https://i.imgur.com/VlWwpqB.png)
+
+## Sprint backlog tasks and estimation
+
+| Sprint backlog task | Estimation |
+| :--- | :---: |
+| `Login page layout` | 5 |
+| `Barber shop main page` | 3 |
+| `Barber shop schedule page` | 3 |
+| `Barber shop prices page` | 3 |
+| `Home page` | 5 |
+| `Barber shop service list page` | 2 |
+| `Barber shop promotions list page` | 2 |
+| `Barber shop service creation` | 2 |
+| `Barber shop promotion creation` | 2 |
+| `Barber shop Home page` | 2 |
+| `Barber shop schedule calendar page` | 2 |

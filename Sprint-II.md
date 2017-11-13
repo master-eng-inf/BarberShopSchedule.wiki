@@ -16,6 +16,7 @@ We are discussing about data model, and we have new concept in data model that w
 | :--- | :---: |
 | `Improve barber shop prices pre appointment activity design` | 2 |
 | `Improve barber shop free hours activity design` | 2 |
+| `BarberShop free hours activity's recycle view changing cards background color on scroll` | 3 |
 
 
 ## Data model

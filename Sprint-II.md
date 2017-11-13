@@ -6,7 +6,7 @@
 ## Daily meetings
 ### Nov 13, 2017
 Sprint 1 has finished, and we have fixed a little tweaks in design. With that general design of application is finished.
-We are discussing about data model, and have new idea that will improve performance of database, also we are talking about which technologies to use, and how to implement it. 
+We are discussing about data model, and we have new concept in data model that will improve performance of database, also we are talking about which technologies to use, and how to implement it. 
 ## Sprint planning
 
 

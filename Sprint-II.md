@@ -2,6 +2,7 @@
 * [Daily meetings](#daily-meetings)
 * [Sprint planning](#sprint-planning)
 * [Sprint backlog and estimation](#sprint-backlog-and-estimation)
+* [New data model](#data-model)
 
 ## Daily meetings
 ### Nov 13, 2017
@@ -15,3 +16,10 @@ We are discussing about data model, and we have new concept in data model that w
 | :--- | :---: |
 | `Improve barber shop prices pre appointment activity design` | 2 |
 | `Improve barber shop free hours activity design` | 2 |
+
+
+## Data model
+New concept in data model.
+  
+![Data Model](https://i.imgur.com/lPjZ1QN.png)
+

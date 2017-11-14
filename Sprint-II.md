@@ -9,7 +9,8 @@
 Sprint 1 has finished, and we have fixed a little tweaks in design. With that general design of application is finished.
 We are discussing about data model, and we have new concept in data model that will improve performance of database, also we are talking about which technologies to use, and how to implement it. 
 ## Sprint planning
-
+The focus of this sprint will be set onto the database and firebase setup. We have decided to use firebase and database symultaneously, firebase will be used for login functionalities such as login with google account etc. And PostgreSQL for 
+database.
 
 ## Sprint backlog and estimation
 | Sprint backlog task | Estimation |

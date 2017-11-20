@@ -13,6 +13,9 @@ We are discussing about data model, and we have new concept in data model that w
 Decision was made to use database system and firebase in combination.
 
 ### Nov 15, 2017  
+Before we start anything we have to define the data models. We made sprint backlog as seen in the picture, also we made a new project on GitHub [Barber Shop Fake Data](https://github.com/master-eng-inf/BarberShopFakeData). In this project we are going to put all the fake data in JSON format.
+![Sprint backlog](https://i.imgur.com/Z854TNw.jpg)
+
 
 ## Sprint planning
 The focus of this sprint will be set onto the database and firebase setup. We have decided to use firebase and database symultaneously, firebase will be used for login functionalities such as login with google account etc. And PostgreSQL for 

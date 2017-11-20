@@ -18,6 +18,20 @@ database.
 | `Improve barber shop prices pre appointment activity design` | 2 |
 | `Improve barber shop free hours activity design` | 2 |
 | `BarberShop free hours activity's recycle view changing cards background color on scroll` | 3 |
+| `Define application models` | 5 |
+| `Barber completion of the schedule list, using JSON fake data receivement (barber)` |  |
+| `Barber promotion list, using JSON fake data receivement (barber)` |  |
+| `Barber services List, using JSON fake data receivement (barber)` |  |
+| `Barber fake services creation, without database connection (barber)` |  |
+| `Barber fake promotion creation, without database connection (barber)` |  |
+| `(Fake data) Get barber shop list` |  |
+| `(Fake data) Get promotional promotions` |  |
+| `(Fake data) Get promotional promotions` |  |
+| `(Fake data) Get barber shop free hours` |  |
+| `(Fake data) Get Barber shop general information` |  |
+| `Firebase connection` |  |
+| `Login` |  |
+| `(Fake data) Get user next appointments list` |  |
 
 
 ## Data model

@@ -19,6 +19,12 @@ Before we start anything we have to define the data models. We made sprint backl
 ### Nov 20, 2017
 We used this daily meeting to choose tasks from sprint backlog that each individual will do.   
 
+### Nov 21, 2017
+Starting the issues, we realized that we need to change Data Model in order to improve de appointment functionaly.
+We discussed posibles changes in the Data Model.
+
+### Nov 22, 2017
+We decided the changes that we will apply in the Data Model (appointment functionality).
 
 ## Sprint planning
 The focus of this sprint will be set onto the database and firebase setup. We have decided to use firebase and database symultaneously, firebase will be used for login functionalities such as login with google account etc. And PostgreSQL for 

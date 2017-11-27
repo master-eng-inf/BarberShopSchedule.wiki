@@ -37,19 +37,22 @@ database.
 | `Improve barber shop free hours activity design` | 2 |
 | `BarberShop free hours activity's recycle view changing cards background color on scroll` | 3 |
 | `Define application models` | 5 |
-| `Barber completion of the schedule list, using JSON fake data receivement (barber)` |  |
-| `Barber promotion list, using JSON fake data receivement (barber)` |  |
-| `Barber services List, using JSON fake data receivement (barber)` |  |
+| `Barber completion of the schedule list, using JSON fake data receivement (barber)` | 4 |
+| `Barber promotion list, using JSON fake data receivement (barber)` | 5 |
+| `Barber services List, using JSON fake data receivement (barber)` | 5 |
 | `Barber fake services creation, without database connection (barber)` |  |
 | `Barber fake promotion creation, without database connection (barber)` |  |
 | `(Fake data) Get barber shop list` |  |
 | `(Fake data) Get promotional promotions` |  |
-| `(Fake data) Get promotional promotions` |  |
-| `(Fake data) Get barber shop free hours` |  |
+| `(Fake data) Barber Promotion Detail` | 3 |
+| `(Fake data) Get barber shop free hours` | 6 |
 | `(Fake data) Get Barber shop general information` |  |
-| `Firebase connection` |  |
+| `Firebase connection (parked)` |  |
 | `Login` |  |
 | `(Fake data) Get user next appointments list` |  |
+| `(Fake data) Barber Promotion Detail` | 3 |
+| `(Fake data) Barber Service Detail` | 3 |
+| `New implementation of Service and Promotion Classes` | 5 |
 
 ## Barber shop fake data
 [Barber shop fake data(JSON)](https://github.com/master-eng-inf/BarberShopFakeData)

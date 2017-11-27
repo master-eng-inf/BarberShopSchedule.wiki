@@ -3,7 +3,7 @@
 * [Sprint planning](#sprint-planning)
 * [Sprint backlog and estimation](#sprint-backlog-and-estimation)
 * [New data model](#data-model)
-
+* [Barber Shop fake data](#barber-shop-fake-data)
 ## Daily meetings
 ### Nov 13, 2017
 Sprint 1 has finished, and we have fixed a little tweaks in design. With that general design of application is finished.
@@ -51,6 +51,9 @@ database.
 | `Login` |  |
 | `(Fake data) Get user next appointments list` |  |
 
+## Barber shop fake data
+[Barber shop fake data(JSON)](https://github.com/master-eng-inf/BarberShopFakeData)
+Following link takes us to a new repository where we stored fake data in JSON . 
 
 ## Data model
 New concept in data model.
